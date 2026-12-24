@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0695-max-area-of-island) |
 | [0877-stone-game](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0877-stone-game) |
 | [0948-bag-of-tokens](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0948-bag-of-tokens) |
+| [0994-rotting-oranges](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0994-rotting-oranges) |
 | [1288-remove-covered-intervals](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/1331-rank-transform-of-an-array) |
 | [1338-reduce-array-size-to-the-half](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/1338-reduce-array-size-to-the-half) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0994-rotting-oranges) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Geometry
 |  |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/badalkhandelwal346-ai/leetcode-/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
